@@ -11,6 +11,7 @@ __global__ void gemv(const float* __restrict__ A, const float* __restrict__ x,fl
         sum+=A[i*N+j]*x[j];
     }
     y[i]=sum;
+    
 
 }
 
